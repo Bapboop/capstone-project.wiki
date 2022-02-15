@@ -6,8 +6,8 @@
 |-------------|--------------|-----------------------|
 | id          | integer      | primary key, not null |
 | username     | string(50) | not null, unique      |
-| email       | string(256) | not null, unique      | 
-| profile_pic | string(256) | |          
+| email       | string(255) | not null, unique      | 
+| profile_pic | string(255) | |          
 | hashed_password   | string(60)      | not null |
 
 - Associations:
@@ -23,7 +23,7 @@
 |-------------|--------------|-----------------------|
 | id          | integer      | primary key, not null |
 | photo_url   | string | not null   |
-| description   | string(256) |     | 
+| description   | string(255) |     | 
 | user_id  | integer |  foreign key, not null   | 
 
 - Associations:
@@ -34,7 +34,7 @@
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | primary key, not null |
-| comment   | string(256) | not null   |
+| comment   | string(255) | not null   |
 | user_id  | integer |  foreign key, not null   | 
 | post_id  | integer |  foreign key, not null   | 
 
