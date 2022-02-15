@@ -28,6 +28,9 @@
 
 - Associations:
   - user_id references the owner of the post.
+  
+  - The post has many comments
+  - The post has many likes
 
 ## Comments
 
