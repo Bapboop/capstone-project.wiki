@@ -34,4 +34,5 @@
    - I want to be able to see all posts that belong to the user.
    - I want to be able to follow the user from this page.
    - I want to be able to see their post count, follower count, and following count.
+   - I want to be able to click on a post from their page and have a modal pop up allow me to view other comments, make a comment, and like the post.
    
